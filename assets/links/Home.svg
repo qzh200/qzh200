@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="86" height="32" viewBox="0 0 86 32" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Home">
+<style>
+text{font-family:'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
+:root{--ink:#304871;--body:#465e82;--blue:#527dc3;--border:#d9e5f6;--paper:#f6faff;--tint:#e5efff;--soft:#afc7e8}
+@media(prefers-color-scheme:dark){:root{--ink:#e0eaff;--body:#c6d6ed;--blue:#97bdfc;--border:#314766;--paper:#192537;--tint:#253958;--soft:#526f95}}
+</style>
+<path transform="translate(4 4)" d="M2 11L12 2l10 9M5 9v12h5v-7h4v7h5V9" stroke="var(--blue)" stroke-width="2"/><text x="34" y="22" font-size="16" font-weight="600" fill="var(--blue)">Home</text>
+</svg>
