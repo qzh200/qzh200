@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>qzh200 · 午后的工作室 | 本地预览</title>
+<style>
+  :root { color-scheme:light; --paper:#fff; --wall:#f1f5fb; --ink:#394f70; --edge:#dce6f2; --hover:#e9f2ff }
+  :root.dark { color-scheme:dark; --paper:#0d1117; --wall:#090e16; --ink:#cbdcf5; --edge:#2c394b; --hover:#1c2a40 }
+  body { margin:0; font:16px/1.5 'Segoe UI',sans-serif; background:var(--wall); color:var(--ink) }
+  main { max-width:840px; margin:24px auto; padding:12px 26px 24px; background:var(--paper); border:1px solid var(--edge); border-radius:18px }
+  header,button { display:flex; align-items:center; gap:8px }
+  header { font:13px Consolas,monospace; margin-bottom:12px }
+  button { cursor:pointer; background:none; color:inherit; border:1px solid var(--edge); border-radius:20px; padding:6px 12px; font:13px 'Microsoft YaHei',sans-serif; margin-left:auto }
+  button:hover { background:var(--hover) }
+  button svg { width:15px; height:15px }
+  .dark #moon,html:not(.dark) #sun {display:none}
+  p { margin:0 0 16px }
+  p:last-child { margin:0 }
+  img { max-width:100%; height:auto; vertical-align:middle }
+  a { text-decoration:none; display:inline-block; max-width:100%; border-radius:16px }
+  a:only-child { width:100% }
+  a:hover,a:focus-visible { outline:2px solid #8cb8ed; outline-offset:1px }
+  p:has(a+a) { line-height:2.1 }
+  @media(max-width:890px){main { margin:0 auto; padding:10px 14px 22px; border:none; border-radius:0 } p:has(a+a) {display:flex; flex-wrap:wrap; gap:12px; justify-content:center; font-size:0} p{margin-bottom:12px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round"><path d="M2.5 1h7l4 4v10h-11zM9 1v5h4M5.5 9h5m-5 3h3"/></svg>
+  README.md
+  <button type="button" id="theme"><svg viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" fill="none"><path id="moon" d="M17.5 12a8 8 0 0 1-10-10a8 8 0 1 0 10 10Z"/><g id="sun"><circle cx="10" cy="10" r="4"/><path d="M10 1v2m0 14v2M1 10h2m14 0h2M4 4l1.4 1.4M15 15l1 1M4 16l1-1m10-10 1-1"/></g></svg><span>深色预览</span></button>
+</header>
+<p align="center">
+  <img src="../assets/banner.svg" width="100%" alt="戴着蓝色耳机的小白猫在用笔记本电脑">
+</p>
+
+<p align="center">
+  <img src="../assets/tags.svg" width="620" alt="Go · Python · TypeScript · Astro · Git · AI · ACG">
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="../assets/about-mobile.svg">
+    <img src="../assets/about.svg" width="100%" alt="平时玩《原神》，喜欢二次元，也喜欢尝试新鲜事物。闲下来就研究 AI，偶尔写点自己用得上的小工具。">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="../assets/projects-mobile.svg">
+    <img src="../assets/projects.svg" width="100%" alt="Projects · 项目">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/qzh200/Viper"><img src="../assets/cards/Viper.svg" width="408" alt="Viper — 宏碁笔记本控制中心"></a>&ensp;
+  <a href="https://github.com/qzh200/ipscan"><img src="../assets/cards/ipscan.svg" width="408" alt="ipscan — 订阅节点质量与延迟检测"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/qzh200/Gomoku"><img src="../assets/cards/Gomoku.svg" width="408" alt="Gomoku — 与三种 AI 引擎对弈五子棋"></a>&ensp;
+  <a href="https://github.com/qzh200/hoshiumi_home"><img src="../assets/cards/hoshiumi_home.svg" width="408" alt="hoshiumi_home — 用 Astro 搭建的个人主页"></a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="../assets/usage-mobile.svg">
+    <img src="../assets/usage.svg" width="100%" alt="AI Usage · AI 使用记录">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://tokscale.ai/u/qzh200"><img src="tokscale.svg" width="100%" alt="Tokscale Stats · qzh200"></a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="../assets/activity-mobile.svg">
+    <img src="../assets/activity.svg" width="100%" alt="Contributions · GitHub 贡献记录">
+  </picture>
+</p>
+
+<p align="center">
+  <img src="../assets/calendar.svg" width="100%" alt="qzh200 的年度 GitHub 贡献日历，蓝白像素小猫在格子上散步">
+</p>
+
+<p align="center">
+  <img src="../assets/footer.svg" width="100%" alt="Thanks for stopping by.">
+</p>
+</main>
+<script>
+  const theme = document.querySelector('#theme');
+  theme.addEventListener('click', () => {
+    const dark = document.documentElement.classList.toggle('dark');
+    theme.querySelector('span').textContent = dark ? '浅色预览' : '深色预览';
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="408" height="134" viewBox="0 0 408 134" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Viper · 宏碁笔记本控制中心">
+<style>
+text{font-family:'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
+:root{--ink:#304871;--body:#465e82;--blue:#527dc3;--border:#d9e5f6;--paper:#f6faff;--tint:#e5efff;--soft:#afc7e8}
+@media(prefers-color-scheme:dark){:root{--ink:#e0eaff;--body:#c6d6ed;--blue:#97bdfc;--border:#314766;--paper:#192537;--tint:#253958;--soft:#526f95}}
+@media (prefers-reduced-motion:no-preference) {
+  .trace { stroke-dasharray:1; animation:trace 3.8s ease-in-out infinite }
+}
+@keyframes trace { 0%,55%,100% {stroke-dashoffset:0} 75% {stroke-dashoffset:-1;opacity:1} 76% {stroke-dashoffset:1;opacity:0} 80% {opacity:1} }
+</style>
+<rect x="1" y="1" width="406" height="132" rx="17" stroke="var(--border)" stroke-width="1.5" fill="var(--paper)"/>
+<text x="21" y="39" font-size="22" font-weight="700" fill="var(--ink)">Viper</text>
+<text x="21" y="70" font-size="16" fill="var(--body)">宏碁笔记本控制中心</text>
+<circle cx="27" cy="104" r="5" fill="#579dd1"/><text x="40" y="109" font-size="15" font-weight="600" fill="var(--blue)">Go</text>
+<g transform="translate(264 16)"><circle cx="53" cy="51" r="48" fill="var(--tint)"/><ellipse cx="55" cy="87" rx="61" ry="4" fill="var(--soft)" opacity=".38"/><g stroke="#58739d" stroke-width="2.3"><g transform="rotate(5 55 57)"><rect x="12" y="19" width="85" height="59" rx="6" fill="#88ace3"/><rect x="17" y="24" width="75" height="48" rx="3" fill="#e2f3ff" stroke-width="1.5"/><path d="M18 63l19-38h13L26 71h-8M33 71l23-46h6L39 71" fill="white" stroke="none" opacity=".8"/><path d="M4 77h102q-1 10-11 10H14Q4 87 4 77Z" fill="#bcd7fa"/><path d="M44 78l2 3h18l2-3" fill="#7194ca" stroke-width="1.4"/><path class="trace" pathLength="1" d="M30 50h11l7-12 8 21 7-14 5 5h10" stroke="#598ad1" stroke-width="3"/></g><path d="M5 24l-8-4M12 15l-6-9M22 11V3" stroke="#89b5ef" stroke-width="3"/></g></g>
+<path d="M378 30l10-10m-10 0h10v10" stroke="var(--blue)" stroke-width="2"/>
+</svg>

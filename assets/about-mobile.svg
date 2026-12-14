@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="390" height="160" viewBox="0 0 390 160" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="关于我">
+<style>
+text{font-family:'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
+:root{--ink:#304871;--body:#465e82;--blue:#527dc3;--border:#d9e5f6;--paper:#f6faff;--tint:#e5efff;--soft:#afc7e8}
+@media(prefers-color-scheme:dark){:root{--ink:#e0eaff;--body:#c6d6ed;--blue:#97bdfc;--border:#314766;--paper:#192537;--tint:#253958;--soft:#526f95}}
+@media(prefers-reduced-motion:no-preference){.blink{animation:blink 5.6s infinite;transform-origin:0 0}.tail{animation:wave 2.3s ease-in-out infinite alternate;transform-origin:42px 22px}.steam{animation:rise 3s ease-in-out infinite}}
+@keyframes blink{0%,90%,95%,100%{transform:scaleY(1)}92%{transform:scaleY(.1)}}@keyframes wave{to{transform:rotate(-17deg)}}@keyframes rise{0%,100%{opacity:.1}45%{opacity:1}100%{transform:translateY(-6px)}}
+</style>
+<g transform="translate(4 3)"><g transform="translate(1 5) scale(0.93) rotate(-5 10 11)"><path d="M3 2L20 12 3 22Z" fill="#ebf4ff" stroke="#5e89d3" stroke-width="4.8"/><path d="M3 2L20 12" stroke="#8bb7fa" stroke-width="1.7"/></g><text x="34" y="24" font-size="23" font-weight="700" fill="var(--ink)">About me</text><path d="M164 18H342" stroke="var(--soft)" stroke-dasharray="3 6" stroke-width="1.5"/><g color="var(--soft)"><g fill="currentColor" transform="translate(366 14) scale(0.85) rotate(16)"><ellipse cy="-2" cx="-4" rx="2.6" ry="3.8"/><ellipse cy="-2" cx="4" rx="2.6" ry="3.8"/><ellipse cx="-10" cy="3" rx="2.5" ry="3.3" transform="rotate(-20 -10 3)"/><ellipse cx="10" cy="3" rx="2.5" ry="3.3" transform="rotate(20 10 3)"/><path d="M0 3C5 3 11 12 5 13Q3 13 0 12Q-3 13-5 13C-11 12-5 3 0 3"/></g></g></g><text fill="var(--body)" font-size="16"><tspan x="5" y="63">平时玩《原神》，喜欢二次元，</tspan><tspan x="5" y="92">也喜欢尝试新鲜事物。</tspan><tspan x="5" y="121">闲下来就研究 AI，</tspan><tspan x="5" y="150">偶尔写点自己用得上的小工具。</tspan></text><g transform="translate(340 68) scale(.59)"><g stroke="#58739d" stroke-width="2.3"><rect x="-76" y="50" width="142" height="16" rx="6" fill="#98bff4"/><path d="M-58 50H62V66H-58Q-69 58-58 50Z" fill="#fdfaff"/><path d="M-55 57h46m32 2h39" stroke="#c3d4f0" stroke-width="1.5"/><path d="M27 56v17l7-4 6 4V56" fill="#ffd0d6" stroke-width="1.6"/><rect x="-72" y="33" width="144" height="17" rx="6" fill="#719dde"/><path d="M-70 33H52Q62 40 52 50H-70Z" fill="#f5faff"/><path d="M-68 44H17M24 40h27" stroke="#c3d4f0" stroke-width="1.5"/></g><g stroke="#58739d" stroke-width="2.3">
+<path class="tail" d="M38 27C69 35 82 6 64 5Q58 5 58 13Q58 20 39 16" fill="#b0d3ff"/>
+<path d="M-35 32Q-28 5 3 4Q46-1 50 22Q52 35 39 35H-24" fill="#fcfdff"/>
+<path d="M19 5l3 6M29 6l3 6" stroke="#b3cef1" stroke-width="5"/>
+<path d="M-64 20L-62-10Q-61-16-55-12L-41-3Q-31-6-21-3L-8-12Q-3-16-3-9L-1 13Q6 35-34 35Q-69 35-64 20Z" fill="#fff"/>
+<path d="M-59 2l1-10 9 7m36 0 7-7 1 11" fill="#facdd2" stroke="none"/>
+<g transform="translate(-33 16)"><path class="blink" d="M-13-3v4M13-3v4" stroke-width="4"/><path d="M-4 2q2 4 4 0q2 4 4 0"/><path d="M-22 3h5M17 3h5" stroke="#f7bec5" stroke-width="3.5"/><path d="M-27 0l-9-1m9 6-8 2m62-7 9-1M27 5l8 2" stroke-width="1.5"/></g>
+<path d="M-52 29C-61 28-63 40-53 40H-48Q-41 39-44 33M-18 30C-22 36-18 41-10 40Q3 39-3 30" fill="#fff"/>
+<g transform="translate(-17 -5) scale(0.45) rotate(-5 10 11)"><path d="M3 2L20 12 3 22Z" fill="#ebf4ff" stroke="#5e89d3" stroke-width="4.8"/><path d="M3 2L20 12" stroke="#8bb7fa" stroke-width="1.7"/></g>
+</g></g>
+</svg>

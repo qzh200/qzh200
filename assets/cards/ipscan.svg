@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="408" height="134" viewBox="0 0 408 134" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="ipscan · 订阅节点质量与延迟检测">
+<style>
+text{font-family:'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
+:root{--ink:#304871;--body:#465e82;--blue:#527dc3;--border:#d9e5f6;--paper:#f6faff;--tint:#e5efff;--soft:#afc7e8}
+@media(prefers-color-scheme:dark){:root{--ink:#e0eaff;--body:#c6d6ed;--blue:#97bdfc;--border:#314766;--paper:#192537;--tint:#253958;--soft:#526f95}}
+@media (prefers-reduced-motion:no-preference) {
+  .signal path { animation:scan 3.6s ease-in-out infinite }
+  .signal path:nth-child(2) {animation-delay:.22s}
+  .signal path:last-child {animation-delay:.44s}
+}
+@keyframes scan { 0%,48%,100% {opacity:1} 18% {opacity:.18} }
+</style>
+<rect x="1" y="1" width="406" height="132" rx="17" stroke="var(--border)" stroke-width="1.5" fill="var(--paper)"/>
+<text x="21" y="39" font-size="22" font-weight="700" fill="var(--ink)">ipscan</text>
+<text x="21" y="70" font-size="16" fill="var(--body)">订阅节点质量与延迟检测</text>
+<circle cx="27" cy="104" r="5" fill="#579dd1"/><text x="40" y="109" font-size="15" font-weight="600" fill="var(--blue)">Go</text>
+<g transform="translate(264 16)"><circle cx="53" cy="51" r="48" fill="var(--tint)"/><ellipse cx="55" cy="87" rx="61" ry="4" fill="var(--soft)" opacity=".38"/><g stroke="#58739d" stroke-width="2.3"><g fill="#fff"><path d="M8 65q-24 1-15-14q3-4 9-3q6-18 21-9q6 4 5 12q12-2 12 8q0 6-7 6Z" stroke="#9ebee5"/><path d="M12 69L7 29q0-5 5-3l6 40m74-1 7-39q4-4 5 2l-5 46" fill="#8db3ea"/><path d="M10 67l13-12h63l12 12" fill="#e4f1ff"/><rect x="8" y="65" width="93" height="21" rx="6" fill="#b8d6fa"/></g><path d="M20 75h1m6 0h1m6 0h1" stroke-width="4" stroke="#fff"/><path d="M75 75h14"/><g class="signal" stroke="#6a9adf" stroke-width="5">
+<path d="M47 40q8-8 16 0"/><path d="M39 32q16-15 32 0"/><path d="M31 24q24-22 48 0"/>
+</g><circle cx="55" cy="47" r="2.4" fill="#6a9adf" stroke="none"/></g></g>
+<path d="M378 30l10-10m-10 0h10v10" stroke="var(--blue)" stroke-width="2"/>
+</svg>

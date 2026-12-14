@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="198" viewBox="0 0 840 198" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="戴着蓝色耳机的小白猫在用笔记本电脑">
+  <style>
+    :root { --paper:#edf5ff; --line:#bfd7f4 }
+    @media (prefers-color-scheme:dark) { :root { --paper:#19283e; --line:#40597b } }
+    @media (prefers-reduced-motion:no-preference) {
+      .head { transform-origin:0 106px; animation:nod 3.2s ease-in-out infinite }
+      .eyes { transform-origin:0 82px; animation:blink 5.6s infinite }
+      .tail { transform-origin:-65px 154px; animation:sway 1.6s ease-in-out infinite alternate }
+      .note { transform-box:fill-box; transform-origin:center; animation:drift 3.2s ease-in-out infinite }
+      .right { animation-delay:-1.6s }
+      .paw { transform-origin:0 130px; animation:beat 1.6s ease-out infinite }
+    }
+    @keyframes nod {
+      0%,100% { transform:rotate(-4deg) }
+      25%,75% { transform:translateY(4px) }
+      50% { transform:rotate(4deg) }
+    }
+    @keyframes blink {
+      0%,39%,43%,86%,90%,100% { transform:scaleY(1) }
+      41%,88% { transform:scaleY(.12) }
+    }
+    @keyframes sway { to { transform:rotate(19deg) } }
+    @keyframes drift {
+      0% { opacity:0; transform:translateY(7px) rotate(-8deg) }
+      20%,65% { opacity:1 }
+      100% { opacity:0; transform:translateY(-33px) rotate(12deg) }
+    }
+    @keyframes beat { 0%,30%,100% { transform:scale(1) } 12% { transform:scale(1.15) } }
+  </style>
+  <rect width="840" height="198" rx="20" fill="var(--paper)"/>
+  <path d="M115 165H725" stroke="var(--line)" stroke-width="3"/>
+  <g transform="translate(420 0)" stroke="#526e98" stroke-width="3.5" fill="#fff">
+    <path class="tail" d="M-62 149Q-102 153-103 124C-105 109-125 110-122 130Q-116 170-58 163" fill="#a6ceff"/>
+    <g class="head">
+    <path d="M-70 91C-76 0 76 0 70 91" fill="none" stroke-width="12"/>
+    <path d="M-70 91C-76 0 76 0 70 91" fill="none" stroke="#94bff5" stroke-width="6"/>
+    <path d="M-64 91Q-67 65-55 26Q-53 19-46 23L-20 43Q0 39 20 43L46 23Q53 19 55 26Q67 65 64 91Q67 126 0 126Q-67 126-64 91Z"/>
+    <path d="M-53 51l5-18 15 13m66 0 15-13 5 18" stroke="none" fill="#ffd4d9"/>
+    <rect x="-79" y="69" width="22" height="40" rx="10" fill="#94bff5"/>
+    <rect x="57" y="69" width="22" height="40" rx="10" fill="#94bff5"/>
+    <path d="M32 51l16 7-14 10Z" fill="#edf6ff" stroke="#699ce0"/>
+    <path class="eyes" d="M-27 79v6m54-6v6" stroke-width="7"/>
+    <path d="M-7 89q3 6 7 0 4 6 7 0"/>
+    <path d="M-42 91h8m68 0h8" stroke="#ffcbd3" stroke-width="6"/>
+    </g>
+    <path d="M-69 158l-9-46q-1-8 7-8H71q8 0 7 8l-9 46" fill="#bcd9ff"/>
+    <rect x="-85" y="155" width="170" height="10" rx="5" fill="#e2efff"/>
+    <g class="paw" fill="white" stroke="none">
+      <circle cx="-11" cy="128" r="3"/><circle cx="11" cy="128" r="3"/>
+      <circle cx="-4" cy="123" r="3.5"/><circle cx="4" cy="123" r="3.5"/>
+      <path d="M0 128c6 0 13 12 5 12q-5-2-10 0c-8 0-1-12 5-12"/>
+    </g>
+    <g class="note" fill="#7ca7df" stroke="none">
+      <path d="M-106 83v-19l16-4v18" stroke="#7ca7df" fill="none"/>
+      <ellipse cx="-110" cy="83" rx="6" ry="4"/><ellipse cx="-94" cy="78" rx="6" ry="4"/>
+    </g>
+    <g class="note right" fill="#7ca7df" stroke="none">
+      <path d="M105 99V81l9 3" stroke="#7ca7df" fill="none"/>
+      <ellipse cx="101" cy="99" rx="6" ry="4"/>
+    </g>
+  </g>
+</svg>
