@@ -3,7 +3,10 @@
 </p>
 
 <p align="center">
-  <img src="assets/tags.svg" width="620" alt="Go · Python · TypeScript · Astro · Git · AI · ACG">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/tags-mobile.svg">
+    <img src="assets/tags.svg" width="746" alt="Go · Python · TypeScript · Astro · Git · AI · ACG">
+  </picture>
 </p>
 
 <p align="center">
@@ -11,6 +14,13 @@
     <source media="(max-width: 600px)" srcset="assets/about-mobile.svg">
     <img src="assets/about.svg" width="100%" alt="平时玩《原神》，喜欢二次元，也喜欢尝试新鲜事物。闲下来就研究 AI，偶尔写点自己用得上的小工具。">
   </picture>
+</p>
+
+<p align="center">
+  <a href="https://blog.hoshiumi.xyz/"><img src="assets/links/Blog.svg" width="82" alt="Blog"></a>
+  <a href="https://hoshiumi.xyz/"><img src="assets/links/Home.svg" width="82" alt="Home"></a>
+  <a href="https://x.com/yvone4247"><img src="assets/links/X.svg" width="82" alt="X"></a>
+  <a href="https://gitee.com/qzh200"><img src="assets/links/Gitee.svg" width="82" alt="Gitee"></a>
 </p>
 
 <p align="center">
@@ -38,7 +48,7 @@
 </p>
 
 <p align="center">
-  <a href="https://tokscale.ai/u/qzh200"><img src="https://tokscale.ai/api/embed/qzh200/svg?template=graph&amp;rank=total&amp;tokens=full&amp;cost=full" width="100%" alt="Tokscale Stats · qzh200"></a>
+  <a href="https://tokscale.ai/u/qzh200"><picture><source media="(prefers-color-scheme: dark)" srcset="https://tokscale.ai/api/embed/qzh200/svg?template=graph&amp;rank=total&amp;tokens=full&amp;cost=full"><img src="https://tokscale.ai/api/embed/qzh200/svg?template=graph&amp;rank=total&amp;tokens=full&amp;cost=full&amp;theme=light" width="100%" alt="Tokscale Stats · qzh200"></picture></a>
 </p>
 
 <p align="center">

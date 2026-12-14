@@ -9,6 +9,14 @@
       .note { transform-box:fill-box; transform-origin:center; animation:drift 3.2s ease-in-out infinite }
       .right { animation-delay:-1.6s }
       .paw { transform-origin:0 130px; animation:beat 1.6s ease-out infinite }
+      .leaves { transform-origin:597px 125px; animation:swayPlant 4s ease-in-out infinite alternate }
+      .steam { animation:steam 3.5s ease-out infinite }
+    }
+    @keyframes swayPlant { from {transform:rotate(-4deg)} to {transform:rotate(5deg)} }
+    @keyframes steam {
+      0%,100% { opacity:0 }
+      40% { opacity:1 }
+      to { transform:translateY(-14px) }
     }
     @keyframes nod {
       0%,100% { transform:rotate(-4deg) }
@@ -29,6 +37,19 @@
   </style>
   <rect width="840" height="198" rx="20" fill="var(--paper)"/>
   <path d="M115 165H725" stroke="var(--line)" stroke-width="3"/>
+  <g stroke="#59769e" stroke-width="3">
+    <path d="M222 129h-9c-22 0-17 25 9 22" stroke-width="5"/>
+    <path d="M218 122h51l-3 31q-1 11-12 11h-22q-11 0-11-11Z" fill="#fff"/>
+    <ellipse cx="243.5" cy="122" rx="25.5" ry="5" fill="#d7b093"/>
+    <path class="steam" d="M237 110c6-8-9-11 0-21m12 21c7-8-8-9 0-17" stroke="#92b3dc"/>
+    <path d="M237 136l14 7-13 8Z" fill="#eff7ff" stroke="#6899dc"/>
+    <g class="leaves" stroke="#548d8a" fill="#9bd5be">
+      <path d="M597 126q-8-25-32-24q3 22 32 24Zm1-1q7-28 33-26q-2 22-33 26Z"/>
+      <path d="M597 120q-23-20-4-45q20 17 4 45Z" fill="#badfc7"/>
+    </g>
+    <path d="M572 125h50l-6 34q-1 5-7 5h-24q-6 0-7-5Z" fill="#aecff8"/>
+    <rect x="569" y="123" width="56" height="10" rx="4" fill="#e4f1ff"/>
+  </g>
   <g transform="translate(420 0)" stroke="#526e98" stroke-width="3.5" fill="#fff">
     <path class="tail" d="M-62 149Q-102 153-103 124C-105 109-125 110-122 130Q-116 170-58 163" fill="#a6ceff"/>
     <g class="head">

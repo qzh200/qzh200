@@ -20,10 +20,13 @@
   p:last-child { margin:0 }
   img { max-width:100%; height:auto; vertical-align:middle }
   a { text-decoration:none; display:inline-block; max-width:100%; border-radius:16px }
+  p:has(a:nth-child(4)) {display:flex;justify-content:center;gap:8px}
+  p:has(a:nth-child(4)) a {width:min(22%,90px)}
+  p:has(a:nth-child(4)) img {width:100%}
   a:only-child { width:100% }
   a:hover,a:focus-visible { outline:2px solid #8cb8ed; outline-offset:1px }
-  p:has(a+a) { line-height:2.1 }
-  @media(max-width:890px){main { margin:0 auto; padding:10px 14px 22px; border:none; border-radius:0 } p:has(a+a) {display:flex; flex-wrap:wrap; gap:12px; justify-content:center; font-size:0} p{margin-bottom:12px}}
+  p:has(a+a):not(:has(a:nth-child(4))) { line-height:2.1 }
+  @media(max-width:890px){main { margin:0 auto; padding:10px 14px 22px; border:none; border-radius:0 } p:has(a+a):not(:has(a:nth-child(4))) {display:flex; flex-wrap:wrap; gap:12px; justify-content:center; font-size:0} p{margin-bottom:12px}}
 </style>
 </head>
 <body>
@@ -38,7 +41,10 @@
 </p>
 
 <p align="center">
-  <img src="../assets/tags.svg" width="620" alt="Go · Python · TypeScript · Astro · Git · AI · ACG">
+  <picture>
+    <source media="(max-width: 600px)" srcset="../assets/tags-mobile.svg">
+    <img src="../assets/tags.svg" width="746" alt="Go · Python · TypeScript · Astro · Git · AI · ACG">
+  </picture>
 </p>
 
 <p align="center">
@@ -46,6 +52,13 @@
     <source media="(max-width: 600px)" srcset="../assets/about-mobile.svg">
     <img src="../assets/about.svg" width="100%" alt="平时玩《原神》，喜欢二次元，也喜欢尝试新鲜事物。闲下来就研究 AI，偶尔写点自己用得上的小工具。">
   </picture>
+</p>
+
+<p align="center">
+  <a href="https://blog.hoshiumi.xyz/"><img src="../assets/links/Blog.svg" width="82" alt="Blog"></a>
+  <a href="https://hoshiumi.xyz/"><img src="../assets/links/Home.svg" width="82" alt="Home"></a>
+  <a href="https://x.com/yvone4247"><img src="../assets/links/X.svg" width="82" alt="X"></a>
+  <a href="https://gitee.com/qzh200"><img src="../assets/links/Gitee.svg" width="82" alt="Gitee"></a>
 </p>
 
 <p align="center">
@@ -73,7 +86,7 @@
 </p>
 
 <p align="center">
-  <a href="https://tokscale.ai/u/qzh200"><img src="tokscale.svg" width="100%" alt="Tokscale Stats · qzh200"></a>
+  <a href="https://tokscale.ai/u/qzh200"><img id="stats" src="tokscale-light.svg" width="100%" alt="Tokscale Stats · qzh200"></a>
 </p>
 
 <p align="center">
@@ -95,6 +108,7 @@
   const theme = document.querySelector('#theme');
   theme.addEventListener('click', () => {
     const dark = document.documentElement.classList.toggle('dark');
+    document.querySelector('#stats').src = dark ? 'tokscale.svg' : 'tokscale-light.svg';
     theme.querySelector('span').textContent = dark ? '浅色预览' : '深色预览';
   });
 </script>
